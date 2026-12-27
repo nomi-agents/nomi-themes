@@ -1,4 +1,4 @@
-# Cookieboty/nomi-themes
+# nomi-agents/nomi-themes
 
 Official standalone repository for Nomi workbench themes, visual suites, and starter templates.
 

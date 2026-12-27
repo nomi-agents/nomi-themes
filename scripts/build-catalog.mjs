@@ -2,7 +2,7 @@ import fs from 'node:fs';
 import path from 'node:path';
 import { buildZipFromDir, sha256 } from './zip.mjs';
 
-const repo = process.env.GITHUB_REPOSITORY || 'Cookieboty/nomi-themes';
+const repo = process.env.GITHUB_REPOSITORY || 'nomi-agents/nomi-themes';
 const baseUrl = process.env.CATALOG_BASE_URL || `https://github.com/${repo}/releases/download/catalog`;
 const dist = 'dist';
 fs.rmSync(dist, { recursive: true, force: true });
