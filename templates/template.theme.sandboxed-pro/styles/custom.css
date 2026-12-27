@@ -1,0 +1,4 @@
+/* Safe Mode (Ctrl/Cmd+Shift+Alt+0) disables custom CSS instantly. */
+[data-nomi-part='composer'] {
+  backdrop-filter: blur(14px);
+}

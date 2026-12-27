@@ -1,0 +1,27 @@
+{
+  "schemaVersion": 1,
+  "id": "com.nomi.theme.aurora-glass",
+  "version": "1.0.0",
+  "name": {
+    "zh": "极光毛玻璃套装",
+    "en": "Aurora Glass Suite"
+  },
+  "description": {
+    "zh": "自适应双模配色 + 内置极光 Shader 动态背景 + 悬浮毛玻璃布局（TierSafe，免权限）。",
+    "en": "Adaptive dual-mode palette + built-in aurora shader + floating glass layout (TierSafe)."
+  },
+  "author": "Cookieboty",
+  "license": "MIT",
+  "minNomiVersion": "2.6.11",
+  "contributes": {
+    "themes": [
+      "themes/theme.json"
+    ],
+    "layouts": [
+      "layouts/floating-glass.json"
+    ],
+    "backgrounds": [
+      "backgrounds/aurora.json"
+    ]
+  }
+}

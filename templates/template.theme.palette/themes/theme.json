@@ -1,0 +1,27 @@
+{
+  "format": 2,
+  "name": {
+    "zh": "示例配色主题",
+    "en": "Sample Palette Theme"
+  },
+  "author": "Your Name",
+  "base": "light",
+  "seeds": {
+    "accent": "#2563eb",
+    "background": "#f6f8fc",
+    "surface": "#ffffff",
+    "text": "#171d29"
+  },
+  "tokens": {},
+  "variants": {
+    "dark": {
+      "seeds": {
+        "accent": "#60a5fa",
+        "background": "#0b1020",
+        "surface": "#131a2e",
+        "text": "#e6ecf8"
+      },
+      "tokens": {}
+    }
+  }
+}

@@ -1,0 +1,21 @@
+{
+  "schemaVersion": 1,
+  "id": "com.nomi.theme.charcoal",
+  "version": "1.0.0",
+  "name": {
+    "zh": "温润炭黑",
+    "en": "Warm Charcoal"
+  },
+  "description": {
+    "zh": "低疲劳柔润深炭灰配温润陶土铜金，适合长时间夜间写作与编程。",
+    "en": "Soft low-fatigue charcoal with warm terracotta copper accents."
+  },
+  "author": "Cookieboty",
+  "license": "MIT",
+  "minNomiVersion": "2.6.11",
+  "contributes": {
+    "themes": [
+      "themes/theme.json"
+    ]
+  }
+}

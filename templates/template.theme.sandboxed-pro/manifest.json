@@ -1,0 +1,30 @@
+{
+  "schemaVersion": 1,
+  "id": "template.theme.sandboxed-pro",
+  "version": "1.0.0",
+  "name": {
+    "zh": "高阶沙箱主题模板（专业）",
+    "en": "Sandboxed Pro Theme Template (Pro)"
+  },
+  "description": {
+    "zh": "自定义 CSS 片段 + 沙箱 HTML 动态背景场景（TierSandboxed，需确认授权）。",
+    "en": "Custom CSS snippet + sandboxed HTML background scene (TierSandboxed)."
+  },
+  "author": "Nomi Contributors",
+  "license": "MIT",
+  "permissions": [
+    "ui:css",
+    "background:sandbox-html"
+  ],
+  "contributes": {
+    "themes": [
+      "themes/theme.json"
+    ],
+    "styles": [
+      "styles/custom.css"
+    ],
+    "backgrounds": [
+      "backgrounds/scene.json"
+    ]
+  }
+}

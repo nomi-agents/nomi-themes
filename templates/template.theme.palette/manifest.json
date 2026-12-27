@@ -1,0 +1,20 @@
+{
+  "schemaVersion": 1,
+  "id": "template.theme.palette",
+  "version": "1.0.0",
+  "name": {
+    "zh": "配色主题模板（入门）",
+    "en": "Palette Theme Template (Starter)"
+  },
+  "description": {
+    "zh": "纯色板双模主题起步模板（TierSafe，免权限）。",
+    "en": "Adaptive dual-mode palette starter template (TierSafe, zero permissions)."
+  },
+  "author": "Nomi Contributors",
+  "license": "MIT",
+  "contributes": {
+    "themes": [
+      "themes/theme.json"
+    ]
+  }
+}

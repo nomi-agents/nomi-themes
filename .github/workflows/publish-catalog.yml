@@ -1,0 +1,28 @@
+name: publish-catalog
+
+on:
+  push:
+    branches: [main]
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  publish:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '24'
+      - run: node scripts/validate.mjs
+      - run: node scripts/build-catalog.mjs
+      - name: Publish to catalog release
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          if ! gh release view catalog >/dev/null 2>&1; then
+            gh release create catalog --title "Nomi Theme Catalog" --notes "Official themes, visual suites, and starter templates."
+          fi
+          gh release upload catalog dist/* --clobber

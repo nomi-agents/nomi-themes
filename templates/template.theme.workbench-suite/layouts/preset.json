@@ -1,0 +1,12 @@
+{
+  "id": "suite-preset",
+  "name": "Suite Glass Layout",
+  "messageStyle": "bubble",
+  "density": "comfortable",
+  "glassBlur": 12,
+  "surfaceOpacity": 0.88,
+  "radiusScale": 1.1,
+  "sidebarPosition": "left",
+  "composerPosition": "bottom",
+  "maxContentWidth": 0
+}

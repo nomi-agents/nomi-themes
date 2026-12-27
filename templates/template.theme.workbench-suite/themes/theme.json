@@ -1,0 +1,27 @@
+{
+  "format": 2,
+  "name": {
+    "zh": "示例工作台套装",
+    "en": "Sample Workbench Suite"
+  },
+  "author": "Your Name",
+  "base": "dark",
+  "seeds": {
+    "accent": "#a78bfa",
+    "background": "#0d0c18",
+    "surface": "#17152a",
+    "text": "#efeefe"
+  },
+  "tokens": {},
+  "variants": {
+    "light": {
+      "seeds": {
+        "accent": "#6d28d9",
+        "background": "#f7f5fc",
+        "surface": "#ffffff",
+        "text": "#1d1930"
+      },
+      "tokens": {}
+    }
+  }
+}

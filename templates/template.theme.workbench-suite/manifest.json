@@ -1,0 +1,26 @@
+{
+  "schemaVersion": 1,
+  "id": "template.theme.workbench-suite",
+  "version": "1.0.0",
+  "name": {
+    "zh": "工作台套装模板（进阶）",
+    "en": "Workbench Suite Template (Intermediate)"
+  },
+  "description": {
+    "zh": "配色 + 布局预设 + 内置 Shader 动态背景模板（TierSafe）。",
+    "en": "Palette + layout preset + built-in shader background template (TierSafe)."
+  },
+  "author": "Nomi Contributors",
+  "license": "MIT",
+  "contributes": {
+    "themes": [
+      "themes/theme.json"
+    ],
+    "layouts": [
+      "layouts/preset.json"
+    ],
+    "backgrounds": [
+      "backgrounds/scene.json"
+    ]
+  }
+}

@@ -1,0 +1,12 @@
+{
+  "id": "floating-glass",
+  "name": "Aurora Floating Glass",
+  "messageStyle": "bubble",
+  "density": "comfortable",
+  "glassBlur": 14,
+  "surfaceOpacity": 0.84,
+  "radiusScale": 1.15,
+  "sidebarPosition": "left",
+  "composerPosition": "floating",
+  "maxContentWidth": 960
+}

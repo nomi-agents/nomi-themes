@@ -1,0 +1,18 @@
+{
+  "enabled": true,
+  "layers": [
+    {
+      "id": "aurora-shader",
+      "name": "Aurora",
+      "kind": "shader",
+      "enabled": true,
+      "shaderPreset": "aurora",
+      "opacity": 0.45,
+      "blur": 0,
+      "speed": 0.7,
+      "interactive": false,
+      "playbackRate": 1
+    }
+  ],
+  "scoped": []
+}

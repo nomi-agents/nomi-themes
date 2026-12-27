@@ -1,0 +1,21 @@
+{
+  "schemaVersion": 1,
+  "id": "com.nomi.theme.sunset",
+  "version": "1.0.0",
+  "name": {
+    "zh": "日落橙",
+    "en": "Sunset Orange"
+  },
+  "description": {
+    "zh": "经典暖奶油底色配日落橙品牌强调色。",
+    "en": "Signature warm cream palette with sunset orange accents."
+  },
+  "author": "Cookieboty",
+  "license": "MIT",
+  "minNomiVersion": "2.6.11",
+  "contributes": {
+    "themes": [
+      "themes/theme.json"
+    ]
+  }
+}

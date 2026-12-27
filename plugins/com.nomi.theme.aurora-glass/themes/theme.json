@@ -1,0 +1,27 @@
+{
+  "format": 2,
+  "name": {
+    "zh": "极光毛玻璃",
+    "en": "Aurora Glass"
+  },
+  "author": "Cookieboty",
+  "base": "dark",
+  "seeds": {
+    "accent": "#5eead4",
+    "background": "#09111b",
+    "surface": "#111d2c",
+    "text": "#e6f2f5"
+  },
+  "tokens": {},
+  "variants": {
+    "light": {
+      "seeds": {
+        "accent": "#0f766e",
+        "background": "#f2f7f8",
+        "surface": "#ffffff",
+        "text": "#13242b"
+      },
+      "tokens": {}
+    }
+  }
+}

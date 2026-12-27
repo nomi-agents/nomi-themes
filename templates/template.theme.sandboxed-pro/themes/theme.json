@@ -1,0 +1,16 @@
+{
+  "format": 2,
+  "name": {
+    "zh": "示例沙箱高阶主题",
+    "en": "Sample Sandboxed Pro Theme"
+  },
+  "author": "Your Name",
+  "base": "dark",
+  "seeds": {
+    "accent": "#38bdf8",
+    "background": "#07111c",
+    "surface": "#0e1d2f",
+    "text": "#e5f3fb"
+  },
+  "tokens": {}
+}

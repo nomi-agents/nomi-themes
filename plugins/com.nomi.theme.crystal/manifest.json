@@ -1,0 +1,21 @@
+{
+  "schemaVersion": 1,
+  "id": "com.nomi.theme.crystal",
+  "version": "1.0.0",
+  "name": {
+    "zh": "日光晶白",
+    "en": "Daylight Crystal"
+  },
+  "description": {
+    "zh": "纯净中性冷白石英与高对比钴蓝强调，通透利落。",
+    "en": "Crisp neutral daylight quartz with cobalt accents."
+  },
+  "author": "Cookieboty",
+  "license": "MIT",
+  "minNomiVersion": "2.6.11",
+  "contributes": {
+    "themes": [
+      "themes/theme.json"
+    ]
+  }
+}

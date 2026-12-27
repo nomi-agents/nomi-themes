@@ -1,0 +1,15 @@
+{
+  "name": "nomi-themes",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "engines": {
+    "node": ">=22"
+  },
+  "scripts": {
+    "init": "node scripts/init.mjs",
+    "validate": "node scripts/validate.mjs",
+    "pack": "node scripts/pack.mjs",
+    "build:catalog": "node scripts/build-catalog.mjs"
+  }
+}
