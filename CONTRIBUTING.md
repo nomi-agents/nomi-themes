@@ -14,7 +14,7 @@ Welcome! Adding a theme takes **one directory and zero dependencies** (Node ≥ 
    ```bash
    npm run validate
    ```
-4. Pack and test directly in Nomi (**Settings → Studio → Plugins → Import local plugin**):
+4. Pack and test directly in Nomi (**Settings → Plugin Marketplace → Import local plugin**; imported theme plugins auto-enable and activate, and can be managed under **Settings → Appearance**):
    ```bash
    npm run pack plugins/com.yourname.theme.nord
    ```

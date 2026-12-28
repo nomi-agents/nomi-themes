@@ -36,8 +36,8 @@ npm run validate
 # 3. Open a pull request — see CONTRIBUTING.md for details
 ```
 
-Test locally in **Nomi Desktop → Settings → Themes / Plugins → Import local `.nomiplugin`** (after running `npm run pack`).  
-在 Nomi 客户端中进入 **设置 → 个性化 / 插件市场 → 导入本地 `.nomiplugin`** 即可预览（先运行 `npm run pack`）。
+Test locally in **Nomi Desktop → Settings → Plugin Marketplace → Import local plugin** (after running `npm run pack`). Imported theme plugins are automatically enabled and activated, and can be switched anytime in **Settings → Appearance**.  
+在 Nomi 客户端中进入 **设置 → 插件市场 → 导入本地插件**（先运行 `npm run pack`），导入后会自动启用并激活主题，也可在 **设置 → 外观** 中随时切换。
 
 See [CONTRIBUTING.md](./CONTRIBUTING.md) for full specs and guidelines.
 
